@@ -244,3 +244,55 @@ img {
 .koko {
   width: 120px;
 }
+
+@media screen and (max-width: 360px) {
+  .top-as {
+    display: none;
+  }
+
+  .big {
+    flex-direction: column;
+  }
+
+  .main {
+    width: 360px;
+    margin-left: 20px;
+  }
+
+  .boxs {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 28px;
+  }
+
+  .small-h2 {
+    width: 352px;
+    text-align: center;
+  }
+
+  .small {
+    flex-direction: column;
+    gap: 0;
+  }
+
+  .grid-boxs {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .leter{
+    margin-left: 0;
+    margin-right: 0;
+    flex-direction: column;
+    background-color: #DC3845;
+    color: white  ;
+  }
+
+  .bottom{
+  flex-direction: column;
+  gap: 41px;
+  }
+
+  .koko{
+    display: none;
+  }
+}
