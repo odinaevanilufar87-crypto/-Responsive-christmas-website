@@ -1,6 +1,6 @@
 * {
   box-sizing: border-box;
-  margin: 0;
+  margin: 0 auto;
   padding: 0;
 }
 .main {
@@ -33,10 +33,12 @@ img {
   gap: 48px;
 }
 .header {
-  gap: 300px;
+  margin: 0 auto;
+  justify-content: space-between;
+  max-width: 968px;
   display: flex;
   align-items: center;
-  justify-content: center;
+  justify-content: space-between;
 }
 .a {
   color: red;
@@ -52,7 +54,9 @@ img {
 }
 .title {
   width: 450px;
+  margin-bottom: 16px;
 }
+
 .big-text {
   color: grey;
   font-size: 14px;
@@ -127,7 +131,7 @@ img {
 .grid-boxs {
   gap: 30px;
   display: grid;
-  grid-template-columns: 1fr 1fr 1fr;
+  grid-template-columns: repeat(3, 200px);
   margin-bottom: 72px;
 }
 .fa-heart {
@@ -136,6 +140,7 @@ img {
 }
 .boxx {
   padding: 10px;
+
   border-radius: 10px;
   position: relative;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
@@ -161,9 +166,9 @@ img {
 }
 .gift-boxs {
   display: flex;
-  gap: 64px;
   align-items: center;
   justify-content: center;
+  margin-bottom: 96px;
 }
 .gift-text {
   font-size: 14px;
@@ -176,9 +181,7 @@ img {
   background-color: red;
   border-radius: 7px;
   padding: 50px;
-  margin-left: 156px;
-  margin-right: 156px;
-  margin-top: 96px;
+  max-width: 968px;
   margin-bottom: 72px;
 }
 .leter-title {
@@ -245,6 +248,94 @@ img {
   width: 120px;
 }
 
+@media screen and (max-width: 720px) {
+
+.header{
+  margin-bottom: 64px;
+}
+
+  .right-top {
+    width: 300px;
+  }
+
+  .boxs {
+    gap: 0;
+  }
+
+  .title {
+    width: 250px;
+  }
+
+  .big-text {
+    width: 250px;
+  }
+
+  .small-text {
+    width: 250px;
+  }
+
+  .grid-boxs {
+    gap: 0;
+  }
+
+  .bottom {
+    gap: 27px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .header {
+    margin-bottom: 72px;
+    gap: 100px;
+  }
+
+  .top-as{
+    gap: 10px;
+  }
+
+  .boxs {
+    gap: 0;
+  }
+
+  .title {
+    width: 250px;
+  }
+
+  .big-text {
+    width: 250px;
+  }
+
+  .small-text {
+    width: 250px;
+  }
+
+  .grid-boxs {
+    gap: 0;
+  }
+
+  .bottom {
+    gap: 27px;
+  }
+}
+
+@media screen and (max-width: 420px) {
+  .top-as {
+    gap: 10px;
+  }
+
+  body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .header {
+    gap: 100px;
+  }
+}
+
 @media screen and (max-width: 360px) {
   .top-as {
     display: none;
@@ -279,20 +370,20 @@ img {
     grid-template-columns: 1fr 1fr;
   }
 
-  .leter{
+  .leter {
     margin-left: 0;
     margin-right: 0;
     flex-direction: column;
-    background-color: #DC3845;
-    color: white  ;
+    background-color: #dc3845;
+    color: white;
   }
 
-  .bottom{
-  flex-direction: column;
-  gap: 41px;
+  .bottom {
+    flex-direction: column;
+    gap: 41px;
   }
 
-  .koko{
+  .koko {
     display: none;
   }
 }
